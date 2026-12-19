@@ -1,0 +1,576 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <title>МайТурс — концепт главной</title>
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="robots" content="noindex,nofollow" />
+    <meta name="referrer" content="no-referrer" />
+    <script defer src="demo.js"></script>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body id="top">
+    <section class="cover">
+      <header class="wrap">
+        <div class="brand">
+          <svg viewBox="0 0 62 48" fill="currentColor">
+            <path
+              d="M1 23.3l7.8-2.7 9.5 3.2L32 16.4 12.6 6.7 20 3.2 44.1 11 53 7.7q6.7-2.1 8 1.4 1.2 3.3-5.4 6.4l-10 4.2-9.4 21.1-7.9 3.2 4.5-19.4L16 31.7 1 23.3Z"
+            />
+            <path fill="var(--red)" d="M1 30q7.4 9 23 3L1 46q7-6 10-7Q3 37 1 30" /></svg
+          >МайТурс
+        </div>
+        <nav id="menu" aria-label="Основное меню"><a href="#destinations">Направления</a><a href="#hot">Горящие туры</a><a href="#russia">По России</a><a href="#team">О нас</a><a href="#contacts">Контакты</a></nav>
+        <aside>
+          <b><a href="tel:+73452588103">+7 (3452) 588-103</a></b>
+          <i><a href="https://t.me/mytours72" target="_blank" rel="noopener noreferrer" aria-label="Канал МайТурс в Telegram"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M2 11Q10 7.5 20.4 3.4Q22.2 2.8 21.9 5Q21 12.5 19.5 19.9Q19 22 17.1 20.9L10.7 16.4Q9.2 15.4 10.7 14L18 7.1Q18.6 6.3 17.6 6.8L7.7 13.3Q6.6 14 5.3 13.6L2 12.6Q.1 11.9 2 11"/></svg></a></i>
+          <span><a href="tel:+73452588103" aria-label="Позвонить в МайТурс"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 18 18 0 0 1-7.9-2.8 18 18 0 0 1-5.5-5.5 18 18 0 0 1-2.8-8A2 2 0 0 1 5.6 3h3a2 2 0 0 1 2 1.7l.5 2.8a2 2 0 0 1-.6 2.1L9 11a14 14 0 0 0 4 4l1.4-1.5a2 2 0 0 1 2.1-.6l2.8.5a2 2 0 0 1 2.7 3.5Z"/></svg></a></span>
+          <span><button type="button" class="menu-button" aria-label="Открыть меню" aria-controls="menu" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"><path d="M4 5h16M4 12h16M4 19h16"/></svg></button></span>
+        </aside>
+      </header>
+      <div class="inside wrap">
+        <div class="mainTitle">
+          <h1>Стамбул</h1>
+          <div class="script">из Тюмени</div>
+        </div>
+      </div>
+      <div class="foot wrap">
+        <a class="action" href="#pick" data-place="Стамбул"><span id="cover-cta">Туры в Стамбул</span>
+          <!-- @license lucide-static v1.94.0 - ISC -->
+          <svg
+            class="lucide lucide-arrow-up-right"
+            xmlns="http://www.w3.org/2000/svg"
+            width="24"
+            height="24"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.75"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="M7 7h10v10" />
+            <path d="M7 17 17 7" />
+          </svg>
+        </a>
+        <div class="next">
+          <div><small>Дальше</small><span id="next-place">Вьетнам</span></div>
+          <img alt="" src="assets/vietnam.webp" id="next-image">
+          <i><button type="button" aria-label="Предыдущее направление" data-slide="-1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m12 19-7-7 7-7M19 12H5"/></svg></button></i>
+          <i><button type="button" aria-label="Следующее направление" data-slide="1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-7-7 7 7-7 7"/></svg></button></i>
+        </div>
+      </div>
+    </section>
+    <section class="search" id="pick" aria-label="Параметры поездки">
+      <form class="wrap" id="trip">
+        <div class="field">
+          <!-- @license lucide-static v1.94.0 - ISC -->
+          <svg
+            class="lucide lucide-map-pin"
+            xmlns="http://www.w3.org/2000/svg"
+            width="24"
+            height="24"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.75"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path
+              d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"
+            />
+            <circle cx="12" cy="10" r="3" />
+          </svg>
+          <label for="city"><small>Откуда</small><select id="city" aria-label="Откуда"><option>Тюмень</option><option>Екатеринбург</option><option>Москва</option></select></label>
+        </div>
+        <div class="field">
+          <!-- @license lucide-static v1.94.0 - ISC -->
+          <svg
+            class="lucide lucide-globe"
+            xmlns="http://www.w3.org/2000/svg"
+            width="24"
+            height="24"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.75"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <circle cx="12" cy="12" r="10" />
+            <path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20" />
+            <path d="M2 12h20" />
+          </svg>
+          <label for="place"><small>Куда</small><select id="place" aria-label="Куда"><option>Любая страна</option><option>Стамбул</option><option>Вьетнам</option><option>Египет</option><option>Сочи</option><option>Куба</option></select></label>
+        </div>
+        <div class="field">
+          <!-- @license lucide-static v1.94.0 - ISC -->
+          <svg
+            class="lucide lucide-calendar-days"
+            xmlns="http://www.w3.org/2000/svg"
+            width="24"
+            height="24"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.75"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="M8 2v3" />
+            <path d="M16 2v3" />
+            <rect x="3" y="3" width="18" height="18" rx="2" />
+            <path d="M3 9h18" />
+            <path d="M8 13h.01" />
+            <path d="M12 13h.01" />
+            <path d="M16 13h.01" />
+            <path d="M8 17h.01" />
+            <path d="M12 17h.01" />
+            <path d="M16 17h.01" />
+          </svg>
+          <label for="date"><small>Вылет</small><input type="date" id="date" aria-label="Вылет"></label>
+        </div>
+        <div class="field">
+          <!-- @license lucide-static v1.94.0 - ISC -->
+          <svg
+            class="lucide lucide-moon"
+            xmlns="http://www.w3.org/2000/svg"
+            width="24"
+            height="24"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.75"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path
+              d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"
+            />
+          </svg>
+          <label for="nights"><small>Ночей</small><select id="nights" aria-label="Ночей"><option>7–10</option><option>3–5</option><option>5–7</option><option>10–14</option></select></label>
+        </div>
+        <div class="field">
+          <!-- @license lucide-static v1.94.0 - ISC -->
+          <svg
+            class="lucide lucide-users-round"
+            xmlns="http://www.w3.org/2000/svg"
+            width="24"
+            height="24"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.75"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="M18 21a8 8 0 0 0-16 0" />
+            <circle cx="10" cy="8" r="5" />
+            <path d="M22 20c0-3.37-2-6.5-4-8a5 5 0 0 0-.45-8.3" />
+          </svg>
+          <label for="party"><small>Туристы</small><select id="party" aria-label="Туристы"><option>2 взрослых</option><option>1 взрослый</option><option>2 взрослых, 1 ребёнок</option><option>2 взрослых, 2 детей</option></select></label>
+        </div>
+        <button type="button" id="trip-button" class="action">
+          <!-- @license lucide-static v1.94.0 - ISC -->
+          <svg
+            class="lucide lucide-search"
+            xmlns="http://www.w3.org/2000/svg"
+            width="24"
+            height="24"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.75"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="m21 21-4.34-4.34" />
+            <circle cx="11" cy="11" r="8" />
+          </svg>
+          Найти тур
+        </button>
+      </form>
+      <noscript><p class="wrap"><a href="https://xn--80ashsfeh.xn--p1ai/poisk-turov" target="_blank" rel="noopener noreferrer">Открыть поиск на сайте агентства</a></p></noscript>
+    </section>
+    <main>
+      <section class="dest wrap" id="destinations">
+        <div class="head">
+          <h2>Куда ещё полететь</h2>
+          <a class="more" href="https://xn--80ashsfeh.xn--p1ai/napravleniya" target="_blank" rel="noopener noreferrer">Все направления
+            <!-- @license lucide-static v1.94.0 - ISC -->
+            <svg
+              class="lucide lucide-arrow-right"
+              xmlns="http://www.w3.org/2000/svg"
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.75"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M5 12h14" />
+              <path d="m12 5 7 7-7 7" />
+            </svg>
+          </a>
+        </div>
+        <div class="story">
+          <figure>
+            <a class="hit" href="#pick" data-place="Куба" aria-label="Параметры тура на Кубу"></a>
+            <img alt="Куба" src="assets/cuba.webp" />
+            <figcaption>
+              <div>Куба<small>Из Москвы</small></div>
+              <i
+                ><!-- @license lucide-static v1.94.0 - ISC -->
+                <svg
+                  class="lucide lucide-arrow-up-right"
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.75"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M7 7h10v10" />
+                  <path d="M7 17 17 7" />
+                </svg>
+              </i>
+            </figcaption>
+          </figure>
+          <div class="route-list">
+            <article>
+              <img alt="Египет" src="assets/egypt.webp" />
+              <div>
+                <h3>Египет</h3><a class="hit" href="#pick" data-place="Египет" aria-label="Параметры тура: Египет"></a>
+                <span>Из Тюмени</span>
+              </div>
+              <!-- @license lucide-static v1.94.0 - ISC -->
+              <svg
+                class="lucide lucide-arrow-up-right"
+                xmlns="http://www.w3.org/2000/svg"
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.75"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M7 7h10v10" />
+                <path d="M7 17 17 7" />
+              </svg>
+            </article>
+            <article>
+              <img alt="Вьетнам" src="assets/vietnam.webp" />
+              <div>
+                <h3>Вьетнам</h3><a class="hit" href="#pick" data-place="Вьетнам" aria-label="Параметры тура: Вьетнам"></a>
+                <span>Из Тюмени</span>
+              </div>
+              <!-- @license lucide-static v1.94.0 - ISC -->
+              <svg
+                class="lucide lucide-arrow-up-right"
+                xmlns="http://www.w3.org/2000/svg"
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.75"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M7 7h10v10" />
+                <path d="M7 17 17 7" />
+              </svg>
+            </article>
+            <article>
+              <img alt="Сочи" src="assets/sochi.webp" />
+              <div>
+                <h3>Сочи</h3><a class="hit" href="#pick" data-place="Сочи" aria-label="Параметры тура: Сочи"></a>
+                <span>Из Тюмени</span>
+              </div>
+              <!-- @license lucide-static v1.94.0 - ISC -->
+              <svg
+                class="lucide lucide-arrow-up-right"
+                xmlns="http://www.w3.org/2000/svg"
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.75"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M7 7h10v10" />
+                <path d="M7 17 17 7" />
+              </svg>
+            </article>
+          </div>
+        </div>
+      </section>
+      <section class="home" id="russia">
+        <div class="shot"><img alt="Берег реки в сосновом лесу" src="assets/cruise.webp" /></div>
+        <div class="rus">
+          <h2>По России</h2>
+          <p>Из Тюмени и Екатеринбурга</p>
+          <a class="route" href="https://xn--80ashsfeh.xn--p1ai/country/rossiya" target="_blank" rel="noopener noreferrer">
+            Речные круизы<!-- @license lucide-static v1.94.0 - ISC -->
+            <svg
+              class="lucide lucide-arrow-up-right"
+              xmlns="http://www.w3.org/2000/svg"
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.75"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M7 7h10v10" />
+              <path d="M7 17 17 7" />
+            </svg></a>
+          <a class="route" href="https://xn--80ashsfeh.xn--p1ai/country/rossiya" target="_blank" rel="noopener noreferrer">
+            Санкт-Петербург<!-- @license lucide-static v1.94.0 - ISC -->
+            <svg
+              class="lucide lucide-arrow-up-right"
+              xmlns="http://www.w3.org/2000/svg"
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.75"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M7 7h10v10" />
+              <path d="M7 17 17 7" />
+            </svg></a>
+          <a class="route" href="https://xn--80ashsfeh.xn--p1ai/country/rossiya" target="_blank" rel="noopener noreferrer">
+            Алтай<!-- @license lucide-static v1.94.0 - ISC -->
+            <svg
+              class="lucide lucide-arrow-up-right"
+              xmlns="http://www.w3.org/2000/svg"
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.75"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M7 7h10v10" />
+              <path d="M7 17 17 7" />
+            </svg></a>
+          <a class="route" href="https://xn--80ashsfeh.xn--p1ai/country/rossiya" target="_blank" rel="noopener noreferrer">
+            Золотое кольцо<!-- @license lucide-static v1.94.0 - ISC -->
+            <svg
+              class="lucide lucide-arrow-up-right"
+              xmlns="http://www.w3.org/2000/svg"
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.75"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M7 7h10v10" />
+              <path d="M7 17 17 7" />
+            </svg></a>
+          <a class="more" href="https://xn--80ashsfeh.xn--p1ai/country/rossiya" target="_blank" rel="noopener noreferrer">Все туры по России
+            <!-- @license lucide-static v1.94.0 - ISC -->
+            <svg
+              class="lucide lucide-arrow-right"
+              xmlns="http://www.w3.org/2000/svg"
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.75"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M5 12h14" />
+              <path d="m12 5 7 7-7 7" />
+            </svg>
+          </a>
+        </div>
+      </section>
+      <section class="team wrap" id="team">
+        <div class="text">
+          <h2>Команда <br />МайТурс</h2>
+          <p>
+            Сравним предложения туроператоров и&nbsp;подберём отель. Оформим тур онлайн или приедем к&nbsp;вам
+            и&nbsp;привезём документы.
+          </p>
+          <a class="action" href="https://xn--80ashsfeh.xn--p1ai/order-tour" target="_blank" rel="noopener noreferrer">
+            Обсудить поездку
+            <!-- @license lucide-static v1.94.0 - ISC -->
+            <svg
+              class="lucide lucide-arrow-up-right"
+              xmlns="http://www.w3.org/2000/svg"
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.75"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M7 7h10v10" />
+              <path d="M7 17 17 7" />
+            </svg>
+          </a>
+        </div>
+        <div class="portraits">
+          <div>
+            <img alt="Людмила Захаренко" src="assets/director.webp" /><b>Людмила Захаренко</b
+            ><small>Директор</small>
+          </div>
+          <div>
+            <img alt="Юлия Паклина" src="assets/julia.webp" /><b>Юлия Паклина</b><small>Менеджер</small>
+          </div>
+          <div>
+            <img alt="Елена Трифонова" src="assets/elena.webp" /><b>Елена Трифонова</b><small>Менеджер</small>
+          </div>
+        </div>
+      </section>
+      <section class="bulletin" id="hot">
+        <div class="wrap">
+          <div class="paper">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path
+                d="M2 11Q10 7.5 20.4 3.4Q22.2 2.8 21.9 5Q21 12.5 19.5 19.9Q19 22 17.1 20.9L10.7 16.4Q9.2 15.4 10.7 14L18 7.1Q18.6 6.3 17.6 6.8L7.7 13.3Q6.6 14 5.3 13.6L2 12.6Q.1 11.9 2 11"
+              />
+            </svg>
+          </div>
+          <div>
+            <h2>Горящие туры в Telegram</h2>
+            <p>Новые предложения от команды МайТурс</p>
+          </div>
+          <a class="action" href="https://t.me/mytours72" target="_blank" rel="noopener noreferrer">
+            Открыть канал
+            <!-- @license lucide-static v1.94.0 - ISC -->
+            <svg
+              class="lucide lucide-arrow-up-right"
+              xmlns="http://www.w3.org/2000/svg"
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.75"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M7 7h10v10" />
+              <path d="M7 17 17 7" />
+            </svg>
+          </a>
+        </div>
+      </section>
+    </main>
+    <footer id="contacts">
+      <div class="wrap">
+        <div class="end">
+          <div>
+            <div class="brand">
+              <svg viewBox="0 0 62 48" fill="currentColor">
+                <path
+                  d="M1 23.3l7.8-2.7 9.5 3.2L32 16.4 12.6 6.7 20 3.2 44.1 11 53 7.7q6.7-2.1 8 1.4 1.2 3.3-5.4 6.4l-10 4.2-9.4 21.1-7.9 3.2 4.5-19.4L16 31.7 1 23.3Z"
+                />
+                <path fill="var(--red)" d="M1 30q7.4 9 23 3L1 46q7-6 10-7Q3 37 1 30" /></svg
+              >МайТурс
+            </div>
+            <span>Турагентство в Тюмени</span>
+          </div>
+          <div>
+            <strong>+7 (3452) 588-103</strong><span>mytours@list.ru</span
+            ><span><a href="https://vk.com/mytours72" target="_blank" rel="noopener noreferrer">ВКонтакте
+              <!-- @license lucide-static v1.94.0 - ISC -->
+              <svg
+                class="lucide lucide-arrow-up-right"
+                xmlns="http://www.w3.org/2000/svg"
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.75"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M7 7h10v10" />
+                <path d="M7 17 17 7" />
+              </svg>
+            </a></span>
+          </div>
+          <div>
+            <strong>Республики, 86, корп. 1</strong><span>3 этаж, каб. 35</span><span>Пн–пт 10:00–17:00</span>
+          </div>
+          <div>
+            <strong>Туристам</strong
+            ><span><a href="https://xn--80ashsfeh.xn--p1ai/pamyatki-turistu" target="_blank" rel="noopener noreferrer">Памятки туристу
+              <!-- @license lucide-static v1.94.0 - ISC -->
+              <svg
+                class="lucide lucide-arrow-up-right"
+                xmlns="http://www.w3.org/2000/svg"
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.75"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M7 7h10v10" />
+                <path d="M7 17 17 7" />
+              </svg> </span
+            ><span><a href="https://xn--80ashsfeh.xn--p1ai/order-tour" target="_blank" rel="noopener noreferrer">Заказать тур
+              <!-- @license lucide-static v1.94.0 - ISC -->
+              <svg
+                class="lucide lucide-arrow-up-right"
+                xmlns="http://www.w3.org/2000/svg"
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.75"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M7 7h10v10" />
+                <path d="M7 17 17 7" />
+              </svg>
+            </a></a></span>
+          </div>
+        </div>
+        <div class="bottom">
+          <span>Демо редизайна · <a href="https://xn--80ashsfeh.xn--p1ai" target="_blank" rel="noopener noreferrer">Сайт МайТурс</a></span><span><a href="https://xn--80ashsfeh.xn--p1ai/privacy-policy" target="_blank" rel="noopener noreferrer">Политика конфиденциальности</a></span><span><a href="#top">Наверх ↑</a></span>
+        </div>
+      </div>
+    </footer>
+    <dialog id="result" aria-labelledby="result-title">
+      <div class="close-bar"><button type="button" aria-label="Закрыть">×</button></div>
+      <h2 id="result-title">Ваши параметры</h2>
+      <p id="trip-summary"></p>
+      <p class="notice">Это демо. Актуальные цены и наличие проверяются в поиске МайТурс. Введите параметры на сайте агентства.</p>
+      <a class="action" href="https://xn--80ashsfeh.xn--p1ai/poisk-turov" target="_blank" rel="noopener noreferrer">К поиску на сайте агентства ↗</a>
+    </dialog>
+  </body>
+</html>
