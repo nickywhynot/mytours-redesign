@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'none'; form-action 'none'; base-uri 'none'; object-src 'none'; frame-src 'none'">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="description" content="«Линия Босфора»: демонстрационная страница подбора тура в Стамбул из Тюмени.">
+  <title>Стамбул из Тюмени · МайТурс — дизайн-концепт</title>
+  <link rel="icon" type="image/svg+xml" href="./assets/wave.svg">
+  <link rel="stylesheet" href="./site.css">
+  <script defer src="./site.js"></script>
+</head>
+<body id="top">
+  <a class="skip" href="#content">Перейти к содержанию</a>
+  <header class="masthead">
+    <div class="mast-inner">
+      <a class="brand" href="#top"><img src="./assets/wave.svg" width="48" height="32" alt=""><span>МайТурс</span></a>
+      <nav aria-label="Основное меню"><a href="#places">Направления</a><a href="#contacts">Контакты</a></nav>
+      <span class="city"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M20 10c0 5-8 11-8 11S4 15 4 10a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="2.8"/></svg>Тюмень</span>
+      <span class="badge">Демо</span>
+    </div>
+  </header>
+  <main id="content">
+    <section class="hero" aria-labelledby="headline">
+      <div class="hero-picture" aria-hidden="true"></div>
+      <div class="wrap hero-inner">
+        <nav class="crumb" aria-label="Хлебные крошки"><a href="#top">Главная</a><span aria-hidden="true">/</span><span aria-current="page">Стамбул</span></nav>
+        <div class="intro">
+          <h1 id="headline">Стамбул<br>из Тюмени</h1>
+          <p>Менеджер подберёт тур<br>на ваши даты</p>
+        </div>
+        <svg class="route-line" viewBox="0 0 660 118" fill="none" aria-hidden="true" preserveAspectRatio="none">
+          <path d="M13 18H39c90 0 63 48 164 48h321c63 0 104 8 126 40" stroke="#ffba29" stroke-width="8" stroke-linecap="round"/>
+          <circle cx="13" cy="18" r="10" fill="#ffba29" stroke="#fff" stroke-width="4"/>
+          <circle cx="650" cy="106" r="10" fill="#ffba29" stroke="#fff" stroke-width="4"/>
+        </svg>
+      </div>
+    </section>
+    <div class="wrap content">
+      <section id="ticket" class="ticket" aria-labelledby="ticket-title">
+        <div class="ticket-head">
+          <h2 id="ticket-title">Подбор тура в Стамбул</h2>
+          <p>Тюмень <span aria-label="в">→</span> Стамбул</p>
+        </div>
+        <div class="tear" aria-hidden="true"></div>
+        <div class="ticket-body">
+          <form id="request" novalidate>
+            <div class="fields">
+              <div class="field"><label for="dates">Даты</label><div class="input"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 2v6m10-6v6M3 10h18m-8 4h4v3h-4z"/></svg><input id="dates" type="date" aria-describedby="date-error" required></div><p class="error" id="date-error"></p></div>
+              <div class="field"><label for="guests">Туристы</label><div class="input"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="9" cy="7" r="3.3"/><path d="M2 21v-2a7 7 0 0 1 14 0v2m1-17a3.3 3.3 0 0 1 0 6.5m2 3a5 5 0 0 1 3 4.5v3"/></svg><select id="guests" aria-describedby="guest-error" required><option value="">Выберите</option><option value="1">1 турист</option><option value="2">2 туриста</option><option value="3">3 туриста</option><option value="4">4 туриста</option><option value="5">5 туристов</option><option value="6">6 туристов</option></select></div><p class="error" id="guest-error"></p></div>
+              <div class="field"><label for="contact">Телефон или Telegram</label><div class="input"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="m22 3-7 18-4-8-8-4 19-6ZM11 13l6-6"/></svg><input id="contact" type="text" placeholder="@demo_tourist" maxlength="64" autocomplete="off" spellcheck="false" aria-describedby="contact-error demo-note" required></div><p class="error" id="contact-error"></p></div>
+            </div>
+            <p class="fineprint" id="demo-note">Демо: используйте вымышленный контакт. Данные не отправляются и не сохраняются.</p>
+            <button type="submit" class="primary">Запросить подбор</button>
+          </form>
+          <section id="confirmation" class="confirmation" hidden aria-labelledby="confirm-title">
+            <h3 id="confirm-title" tabindex="-1">Готово! Подбор смоделирован.</h3>
+            <p id="request-summary"></p>
+            <p>Это пример подтверждения. Менеджер не получит заявку.</p>
+            <button type="button" class="secondary" id="reset">Начать заново</button>
+          </section>
+          <a class="self-link" id="self-link" href="#self-search">Искать самостоятельно</a>
+          <section id="self-search" class="self-search" aria-labelledby="search-title" hidden>
+            <h3 id="search-title" tabindex="-1">Самостоятельный поиск</h3>
+            <p>Тюмень → Стамбул. Ниже только примеры, без цен, наличия и бронирования.</p>
+            <label for="style">Как хотите провести поездку?</label>
+            <select id="style"><option value="city">Знакомство с городом</option><option value="water">Прогулки у воды</option></select>
+            <button type="button" class="secondary" id="show-examples">Показать примеры</button>
+            <div id="examples" aria-live="polite"></div>
+          </section>
+        </div>
+      </section>
+      <section class="places" id="places" aria-labelledby="places-title">
+        <h2 id="places-title">Что посмотреть</h2>
+        <div class="gallery">
+          <button type="button" data-place="bos" class="place bos"><span><i>01</i> Босфор</span></button>
+          <button type="button" data-place="sul" class="place sul"><span><i>02</i> Султанахмет</span></button>
+          <button type="button" data-place="gal" class="place gal"><span><i>03</i> Галата</span></button>
+        </div>
+      </section>
+      <footer id="contacts">
+        <div><strong>МайТурс</strong><p>Дизайн-концепт страницы направления. Реальные контакты и бронирование не подключены.</p></div>
+        <a href="#ticket">К подбору тура ↑</a>
+      </footer>
+    </div>
+  </main>
+  <dialog id="place-dialog" aria-labelledby="place-title">
+    <div class="dialog-body">
+      <button type="button" class="close" id="close" aria-label="Закрыть">×</button>
+      <h2 id="place-title"></h2>
+      <p id="place-copy"></p>
+      <button type="button" class="secondary" id="back-to-ticket">К подбору тура</button>
+    </div>
+  </dialog>
+</body>
+</html>
