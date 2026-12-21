@@ -26,8 +26,8 @@ h1,h2,h3{font-weight:900;letter-spacing:-.043em;line-height:1.04}
 .city svg{width:1.3em;height:1.3em}
 .badge{color:#f8d36e;border:1px solid #f8d36e70;padding:2px 6px;border-radius:4px;font-size:11px;letter-spacing:.04em}
 .hero{position:relative;isolation:isolate;background:#052747;color:white;overflow:hidden}
-.hero-picture{pointer-events:none;position:absolute;z-index:-3;inset:0 0 0 34%;background-image:var(--art);background-size:151.5% 348.3%;background-position:100% 7.77%;background-repeat:no-repeat}
-.hero::before{content:"";position:absolute;inset:0;z-index:-2;background:linear-gradient(90deg,#062748 29%,#062748 35%,#062748dd 42%,#0627481f 59%,transparent 73%),linear-gradient(0deg,#143f5d 0%,transparent 20%)}
+.hero-picture{pointer-events:none;position:absolute;z-index:-3;inset:0 0 0 42%;background-image:var(--art);background-size:172.4% 348.3%;background-position:100% 7.77%;background-repeat:no-repeat}
+.hero::before{content:"";position:absolute;inset:0;z-index:-2;background:linear-gradient(90deg,#062748 32%,#062748 42%,#0627489e 49%,#0627481f 63%,transparent 73%),linear-gradient(0deg,#143f5d 0%,transparent 20%)}
 .hero-inner{min-height:clamp(438px,53vw,710px);position:relative;padding-top:clamp(15px,2.2vw,31px);padding-bottom:115px}
 .crumb{display:flex;gap:.55em;align-items:center;color:#eaf7ff;font-size:clamp(14px,1.9vw,20px)}
 .crumb a:hover{text-decoration-thickness:2px}
@@ -100,10 +100,10 @@ dialog::backdrop{background:#01182cbb}
   .mast-inner nav a{min-height:44px;display:flex;align-items:center}
   .city{margin-inline-start:0}
   .hero-inner{min-height:423px;padding-bottom:102px}
-  .hero-picture{left:16%;background-size:151.5% 348.3%}
+  .hero-picture{left:16%;background-size:auto 348.3%;background-position:96% 7.77%;mask-image:linear-gradient(90deg,transparent 0%,black 30%)}
   .hero::before{background:linear-gradient(90deg,#062748 5%,#062748de 30%,#06274860 66%,#0627481f),linear-gradient(0deg,#123c59 0%,transparent 25%)}
   .intro{margin-top:clamp(47px,12vw,70px)}
-  .route-line{width:76%;bottom:21px;height:74px}
+  .route-line{width:76%;bottom:29px;height:74px}
   .fields{grid-template-columns:1fr;gap:10px}
   .ticket-head,.ticket-body{padding-inline:20px}
   .gallery{height:auto;grid-template:1.3fr 1fr/1fr 1fr;gap:8px}
